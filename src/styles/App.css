@@ -1,0 +1,138 @@
+/* General App Styles */
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: sans-serif;
+  background-color: #121212;
+  color: #ddd;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* --- Simple Grid Layout --- */
+.main-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.actions {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 1em;
+  max-width: 300px; /* <-- Add this line. Adjust the number as you like. */
+}
+
+.main-column, .sidebar-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.actions h2 {
+  text-align: center;
+}
+
+.action-button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+
+
+/* --- Panel Styles --- */
+.actions, .log, .quest-log-panel {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 1em;
+}
+
+
+/* --- THE NEW, SIMPLE QUEST LOG STYLE --- */
+.quest-log-panel {
+  max-height: 300px; /* Give it a maximum height */
+  overflow-y: auto; /* Add a scrollbar if the content is taller than 300px */
+}
+
+/* --- Text & Component Styles --- */
+h2 { margin-top: 0; font-size: 1.2em; }
+h3 { font-size: 1em; }
+p, button { font-size: 0.9em; }
+
+/* ... The rest of the styles are for the content inside the panels ... */
+.quest-item p { margin: 0 0 8px 0; font-size: 0.85em; }
+.quest-reward { margin-bottom: 8px; font-size: 0.85em; font-style: italic; color: #aaa; }
+.quest-progress { font-weight: bold; font-size: 0.9em; }
+.action-button { width: 100%; padding: 10px; margin-bottom: 10px; }
+.action-progress {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.progress-bar-container {
+  height: 10px;
+  flex-grow: 1;
+  background-color: #333;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #4caf50; /* This color was missing! */
+  transition: width 0.1s linear;
+}
+
+.progress-text {
+  /* This should NOT be absolutely positioned */
+  margin-left: 10px;
+  font-size: 0.9em;
+  width: 40px;
+}
+.story-event-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.75); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+.story-event-modal { background-color: #222; border: 1px solid #555; padding: 2em; border-radius: 8px; max-width: 600px; color: #ddd; }
+.story-event-choices { margin-top: 1.5em; display: flex; gap: 1em; }
+
+
+/* ADD THESE NEW RULES */
+.status-panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 1em;
+}
+
+.status-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.status-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.9em;
+}
+
+.status-line label {
+  color: #aaa;
+  margin-right: 10px;
+}
+
+/* REMOVE these old rules, as they are now replaced by the ones above */
+/* .dashboard { ... } */
+/* .world-status-panel { ... } */
+/* .status-item { ... } */
+/* .status-label { ... } */
+/* .status-value { ... } */
